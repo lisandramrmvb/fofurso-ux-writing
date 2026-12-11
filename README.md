@@ -4,7 +4,7 @@ Product copy for **Fofurso**, a fictional app for a children's toy and plush sto
 
 The copy was written in **European Portuguese** and localized into **English (US)** and **Spanish (Spain)**.
 
-- 📄 **Case study (PDF):** [Estudo de UX Copywriting aplicado a uma app](https://drive.google.com/drive/folders/1CD0E1a81xi2Q2AOdKWqkrChsAjOnnt_R?usp=drive_link)
+- 📄 **Case study (PDF):** [Estudo de UX Copywriting aplicado a uma app](https://drive.google.com/drive/folders/10adlC1TluyoA0nLQ6vKaFb32g-P_qqrL?usp=sharing)
 - 🎨 **Screens in Figma:** [Fofurso — App (Design)](https://www.figma.com/design/ZdmY3cRMHXsice7GKUcOrU)
 
 ## In numbers
