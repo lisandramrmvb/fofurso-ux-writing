@@ -1,0 +1,174 @@
+{
+  "splash": {
+    "tagline": "Brinquedos e peluches para crescer feliz"
+  },
+  "onboarding": {
+    "skip": "Saltar",
+    "title": "Olá! Que bom ter-te por cá",
+    "body": "Descobre peluches, brinquedos e roupinha para os mais pequenos — e encontra a loja Fofurso mais perto de ti.",
+    "cta_start": "Começar",
+    "cta_login": "Já tenho conta"
+  },
+  "location": {
+    "title": "Onde estás?",
+    "body": "Ativa a localização para te mostrarmos a loja Fofurso mais perto, o horário e o caminho até lá.",
+    "cta_allow": "Permitir localização",
+    "cta_choose_city": "Escolher a cidade",
+    "privacy_note": "Só usamos a tua localização enquanto tens a app aberta.",
+    "permission": {
+      "purpose": "A Fofurso usa a tua localização para te mostrar a loja mais perto e o caminho até lá."
+    }
+  },
+  "stores": {
+    "search": {
+      "placeholder": "Cidade ou código postal"
+    },
+    "title": "Lojas perto de ti",
+    "badge": {
+      "nearest": "A mais perto"
+    },
+    "status": {
+      "open_until": "Aberta até às {{time}}",
+      "opens_tomorrow": "Abre amanhã às {{time}}"
+    },
+    "cta_directions": "Ver caminho",
+    "cta_choose": "Escolher loja"
+  },
+  "home": {
+    "greeting_morning": "Bom dia!",
+    "title": "Olá, família",
+    "store_chip": "{{store}} · a {{distance}}",
+    "store_change": "Mudar",
+    "search": {
+      "placeholder": "Procurar peluches, brinquedos…"
+    },
+    "banner": {
+      "title": "Coleção de inverno",
+      "body": "Peluches quentinhos para os dias frios",
+      "cta": "Ver coleção"
+    },
+    "categories": {
+      "title": "Categorias",
+      "plush": "Peluches",
+      "toys": "Brinquedos",
+      "baby": "Bebé",
+      "gifts": "Presentes"
+    },
+    "favorites": {
+      "title": "Favoritos dos pequenos",
+      "see_all": "Ver tudo"
+    }
+  },
+  "tabbar": {
+    "home": "Início",
+    "stores": "Lojas",
+    "favorites": "Favoritos",
+    "account": "Conta"
+  },
+  "signup": {
+    "title": "Cria a tua conta",
+    "subtitle": "Guarda os favoritos e recebe as novidades da tua loja.",
+    "name": {
+      "label": "Nome completo",
+      "placeholder": "Ex.: Ana Silva",
+      "error": {
+        "surname_missing": "Escreve também o teu apelido."
+      }
+    },
+    "dob": {
+      "label": "Data de nascimento",
+      "placeholder": "DD/MM/AAAA",
+      "error": {
+        "invalid_date": "Esta data não existe. Confirma o dia e o mês."
+      }
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "nome@exemplo.com",
+      "error": {
+        "incomplete": "Falta o final do email. Ex.: nome@exemplo.com"
+      }
+    },
+    "password": {
+      "label": "Palavra-passe",
+      "placeholder": "Cria uma palavra-passe",
+      "helper": "8 caracteres ou mais, com letras e números.",
+      "error": {
+        "too_weak": "Quase! Junta um número e usa 8 caracteres ou mais."
+      }
+    },
+    "password_confirm": {
+      "label": "Confirmar palavra-passe",
+      "placeholder": "Escreve-a outra vez",
+      "error": {
+        "mismatch": "As palavras-passe não são iguais. Escreve a mesma nos dois campos."
+      }
+    },
+    "code_notice": "Vamos enviar-te um código por email para confirmar a conta.",
+    "cta": "Continuar",
+    "legal": "Ao continuar, aceitas os <terms>Termos de Utilização</terms> e a <privacy>Política de Privacidade</privacy>."
+  },
+  "push": {
+    "verification_code": {
+      "title": "Fofurso · Código de verificação",
+      "body": "O teu código é {{code}}. Não o partilhes com ninguém."
+    }
+  },
+  "confirm_email": {
+    "title": "Confirma o teu email",
+    "subtitle": "Escreve o código de 4 dígitos que enviámos para <b>{{email}}</b>.",
+    "resend": "Não recebeste? <link>Reenviar código</link>",
+    "cta": "Confirmar código",
+    "error": {
+      "wrong_code": "O código não está certo. Confirma os números no email ou pede um novo."
+    }
+  },
+  "login": {
+    "title": "Olá de novo!",
+    "subtitle": "Entra na tua conta para veres os teus favoritos e a loja mais perto.",
+    "email": {
+      "label": "Email",
+      "placeholder": "nome@exemplo.com"
+    },
+    "password": {
+      "label": "Palavra-passe",
+      "placeholder": "A tua palavra-passe"
+    },
+    "forgot_password": "Esqueceste-te da palavra-passe?",
+    "cta": "Entrar",
+    "signup_link": "Ainda não tens conta? <link>Criar conta</link>",
+    "error": {
+      "invalid_credentials": "O email ou a palavra-passe não estão certos. Tenta outra vez."
+    }
+  },
+  "recover": {
+    "title": "Recupera a tua palavra-passe",
+    "subtitle": "Escreve o email da tua conta. Vamos enviar-te um link para criares uma nova palavra-passe.",
+    "email": {
+      "label": "Email",
+      "placeholder": "nome@exemplo.com"
+    },
+    "cta": "Enviar link",
+    "back_to_login": "Afinal lembras-te? <link>Voltar a entrar</link>"
+  },
+  "recover_sent": {
+    "title": "Vê o teu email",
+    "body": "Se houver uma conta com <b>{{email}}</b>, vais receber um link daqui a poucos minutos. Não encontras? Espreita a pasta de spam.",
+    "cta": "Voltar a entrar",
+    "resend": "Não chegou nada? <link>Reenviar link</link>"
+  },
+  "new_password": {
+    "title": "Cria uma nova palavra-passe",
+    "subtitle": "Escolhe uma que ainda não tenhas usado na Fofurso.",
+    "password": {
+      "label": "Nova palavra-passe",
+      "placeholder": "Cria uma palavra-passe",
+      "helper": "8 caracteres ou mais, com letras e números."
+    },
+    "password_confirm": {
+      "label": "Confirmar palavra-passe",
+      "placeholder": "Escreve-a outra vez"
+    },
+    "cta": "Guardar palavra-passe"
+  }
+}

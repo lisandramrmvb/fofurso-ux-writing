@@ -1,0 +1,174 @@
+{
+  "splash": {
+    "tagline": "Toys and plushies for growing up happy"
+  },
+  "onboarding": {
+    "skip": "Skip",
+    "title": "Hi! We're so glad you're here",
+    "body": "Discover plushies, toys and clothes for little ones — and find the Fofurso store nearest you.",
+    "cta_start": "Get started",
+    "cta_login": "I already have an account"
+  },
+  "location": {
+    "title": "Where are you?",
+    "body": "Turn on location so we can show you the nearest Fofurso store, its opening hours and how to get there.",
+    "cta_allow": "Allow location",
+    "cta_choose_city": "Choose a city",
+    "privacy_note": "We only use your location while the app is open.",
+    "permission": {
+      "purpose": "Fofurso uses your location to show you the nearest store and how to get there."
+    }
+  },
+  "stores": {
+    "search": {
+      "placeholder": "City or postal code"
+    },
+    "title": "Stores near you",
+    "badge": {
+      "nearest": "Nearest"
+    },
+    "status": {
+      "open_until": "Open until {{time}}",
+      "opens_tomorrow": "Opens tomorrow at {{time}}"
+    },
+    "cta_directions": "Get directions",
+    "cta_choose": "Choose store"
+  },
+  "home": {
+    "greeting_morning": "Good morning!",
+    "title": "Hi, family",
+    "store_chip": "{{store}} · {{distance}} away",
+    "store_change": "Change",
+    "search": {
+      "placeholder": "Search plushies, toys…"
+    },
+    "banner": {
+      "title": "Winter collection",
+      "body": "Cozy plushies for cold days",
+      "cta": "See collection"
+    },
+    "categories": {
+      "title": "Categories",
+      "plush": "Plushies",
+      "toys": "Toys",
+      "baby": "Baby",
+      "gifts": "Gifts"
+    },
+    "favorites": {
+      "title": "Little ones' favorites",
+      "see_all": "See all"
+    }
+  },
+  "tabbar": {
+    "home": "Home",
+    "stores": "Stores",
+    "favorites": "Favorites",
+    "account": "Account"
+  },
+  "signup": {
+    "title": "Create your account",
+    "subtitle": "Save your favorites and get the latest news from your store.",
+    "name": {
+      "label": "Full name",
+      "placeholder": "E.g. Ana Silva",
+      "error": {
+        "surname_missing": "Add your last name too."
+      }
+    },
+    "dob": {
+      "label": "Date of birth",
+      "placeholder": "MM/DD/YYYY",
+      "error": {
+        "invalid_date": "This date doesn't exist. Check the month and day."
+      }
+    },
+    "email": {
+      "label": "Email",
+      "placeholder": "name@example.com",
+      "error": {
+        "incomplete": "The end of your email is missing. E.g. name@example.com"
+      }
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Create a password",
+      "helper": "8 or more characters, with letters and numbers.",
+      "error": {
+        "too_weak": "Almost there! Add a number and use 8 or more characters."
+      }
+    },
+    "password_confirm": {
+      "label": "Confirm password",
+      "placeholder": "Type it again",
+      "error": {
+        "mismatch": "The passwords don't match. Type the same one in both fields."
+      }
+    },
+    "code_notice": "We'll email you a code to confirm your account.",
+    "cta": "Continue",
+    "legal": "By continuing, you agree to the <terms>Terms of Use</terms> and the <privacy>Privacy Policy</privacy>."
+  },
+  "push": {
+    "verification_code": {
+      "title": "Fofurso · Verification code",
+      "body": "Your code is {{code}}. Don't share it with anyone."
+    }
+  },
+  "confirm_email": {
+    "title": "Confirm your email",
+    "subtitle": "Enter the 4-digit code we sent to <b>{{email}}</b>.",
+    "resend": "Didn't get it? <link>Resend code</link>",
+    "cta": "Confirm code",
+    "error": {
+      "wrong_code": "That code isn't right. Check the numbers in the email or ask for a new one."
+    }
+  },
+  "login": {
+    "title": "Welcome back!",
+    "subtitle": "Log in to see your favorites and your nearest store.",
+    "email": {
+      "label": "Email",
+      "placeholder": "name@example.com"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Your password"
+    },
+    "forgot_password": "Forgot your password?",
+    "cta": "Log in",
+    "signup_link": "Don't have an account? <link>Sign up</link>",
+    "error": {
+      "invalid_credentials": "Your email or password isn't right. Try again."
+    }
+  },
+  "recover": {
+    "title": "Reset your password",
+    "subtitle": "Enter your account email. We'll send you a link to create a new password.",
+    "email": {
+      "label": "Email",
+      "placeholder": "name@example.com"
+    },
+    "cta": "Send link",
+    "back_to_login": "Remembered it? <link>Back to log in</link>"
+  },
+  "recover_sent": {
+    "title": "Check your email",
+    "body": "If there's an account for <b>{{email}}</b>, you'll get a link in a few minutes. Can't find it? Check your spam folder.",
+    "cta": "Back to log in",
+    "resend": "Nothing yet? <link>Resend link</link>"
+  },
+  "new_password": {
+    "title": "Create a new password",
+    "subtitle": "Choose one you haven't used on Fofurso before.",
+    "password": {
+      "label": "New password",
+      "placeholder": "Create a password",
+      "helper": "8 or more characters, with letters and numbers."
+    },
+    "password_confirm": {
+      "label": "Confirm password",
+      "placeholder": "Type it again"
+    },
+    "cta": "Save password"
+  }
+}
